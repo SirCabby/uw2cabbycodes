@@ -1,0 +1,31 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+
+# ---- Windows .exe build output (tools/build_windows_exe.bat) ----
+build/
+dist/
+*.spec
+
+# ---- Local config (your save folder / game paths) ----
+config.mk
+
+# ---- never commit game data or saves ----
+# fallback item tables extracted from the game by `make builtin`
+uw2save/builtin_data.py
+uw2editor-backups/
+SAVE[0-9]/
+*.DAT
+*.dat
+*.ARK
+*.ark
+*.gog
+*.iso
+DESC
+
+# ---- IDEs / OS junk ----
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

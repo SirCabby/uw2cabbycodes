@@ -1,0 +1,18 @@
+# Copy this file to config.mk and set your local paths.
+#   cp config.mk.example config.mk
+# config.mk is gitignored, so your personal values never enter the repo.
+# Spaces in paths are fine; do not quote.
+
+# The folder holding SAVE1..SAVE4. With GOG (Heroic or Galaxy) it is the game's
+# cloud_saves/UNDEROM2 folder.
+# Linux/Heroic example: SAVES := /home/you/Games/Heroic/Ultima Underworld 2/cloud_saves/UNDEROM2
+# Windows/GOG example:  SAVES := C:/GOG Games/Ultima Underworld 2/cloud_saves/UNDEROM2
+SAVES := /path/to/cloud_saves/UNDEROM2
+
+# Your copy of the game data, used by `make builtin` and the tests: the install
+# folder, its DATA folder, or a CD image such as GOG's game.gog.
+GAME := /path/to/Ultima Underworld 2/game.gog
+
+# Where `make install` puts a ready-to-run copy of the editor. Inside the save
+# folder the editor finds your saves (and the game files) by itself.
+INSTALL_DIR := $(SAVES)/uw2-save-editor
